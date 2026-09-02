@@ -34,6 +34,41 @@ I care about clear architecture, pragmatic engineering and software that solves 
 
 ## Selected work
 
+### [Noindexed](https://noindexed.com)
+
+> A deploy can break your SEO without failing a single test.
+>
+> Noindexed watches production for a `noindex` that shouldn't be there, a rewritten `robots.txt` or a canonical still pointing at staging — and tells you in minutes, not three weeks later when the traffic is already gone.
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/Monitoring-0F766E?style=flat-square" alt="Monitoring">
+</p>
+
+[noindexed.com →](https://noindexed.com)
+
+---
+
+### [RepoMeter](https://repometer.online)
+
+> GitHub deletes your repository traffic data after 14 days. RepoMeter keeps it.
+>
+> Connect your GitHub account, pick the repos you care about, and keep the views, clones and referrers GitHub throws away — so you can still tell what a launch did six months after the launch.
+
+<p>
+  <img src="https://img.shields.io/badge/Hosted_SaaS-0F766E?style=flat-square" alt="Hosted SaaS">
+  <img src="https://img.shields.io/badge/GitHub_App-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub App">
+  <img src="https://img.shields.io/badge/Analytics-6e40c9?style=flat-square" alt="Analytics">
+  <img src="https://img.shields.io/badge/Read--only_access-1F2937?style=flat-square" alt="Read-only access">
+</p>
+
+[repometer.online →](https://repometer.online)
+
+---
+
 ### [herdr-logbook](https://github.com/Resetnak/herdr-logbook)
 
 > Terminal-native working memory for Herdr.
