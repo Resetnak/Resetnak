@@ -9,6 +9,15 @@ I build small products that watch things nobody else is watching.
 
 ## What I'm building
 
+### [CoolDeck](https://github.com/Resetnak/cooldeck)
+Your Coolify fleet, one keystroke away.
+
+Deployments, logs, restarts and instance switching for Coolify - from the terminal you already have open.
+
+No browser tab. No daemon. No token on screen. On purpose.
+
+→ [repository](https://github.com/Resetnak/cooldeck)
+
 ### [Noindexed](https://noindexed.com)
 
 A deploy can break your SEO without failing a single test.
